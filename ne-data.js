@@ -62,7 +62,7 @@ const NE_PAGES = [
       "timeline"
     ],
     "dateAdded": "2026-10-29",
-    "dateUpdated": "2026-10-29"
+    "dateUpdated": "2026-12-22"
   },
   {
     "slug": "federal-permits",
@@ -70,7 +70,7 @@ const NE_PAGES = [
     "callNumber": "NE 200.01",
     "name": "The Federal Permits",
     "roleTag": "Docket \u00b7 NRC, DOE, Department of War",
-    "summary": "The NRC rule that reuses DOE and military reviews, DOE's categorical exclusion for advanced reactors, Operation Windlord, and Texas v. NRC.",
+    "summary": "The NRC rule that reuses DOE and military reviews, DOE's categorical exclusion for advanced reactors, Operation Windlord, and how Texas v. NRC ended.",
     "tags": [
       "NRC",
       "DOE",
@@ -79,7 +79,7 @@ const NE_PAGES = [
       "Texas v. NRC"
     ],
     "dateAdded": "2026-10-29",
-    "dateUpdated": "2026-10-29"
+    "dateUpdated": "2026-12-22"
   },
   {
     "slug": "san-rafael-lab",
@@ -96,7 +96,7 @@ const NE_PAGES = [
       "Orangeville"
     ],
     "dateAdded": "2026-10-29",
-    "dateUpdated": "2026-10-29"
+    "dateUpdated": "2026-12-22"
   },
   {
     "slug": "carbon-county-lease",
