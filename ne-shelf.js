@@ -92,3 +92,7 @@
     "@media print{.up-tools,.up-totop{display:none}}";
   document.head.appendChild(st);
 })();
+
+/* Hive footer line: "Page last updated" + "Search every Hive page" + "Browse every page, by shelf".
+   One shared file in the Hive library; added Dec. 21, 2026. */
+(function(){if(document.getElementById('hive-footer-js'))return;var s=document.createElement('script');s.id='hive-footer-js';s.defer=true;s.src='https://weber-county-hive.github.io/-weber-county-hive-index/hive-footer.js';(document.head||document.documentElement).appendChild(s);})();
