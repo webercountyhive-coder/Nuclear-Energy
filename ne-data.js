@@ -65,6 +65,24 @@ const NE_PAGES = [
     "dateUpdated": "2026-12-22"
   },
   {
+    "slug": "nuclear-questions",
+    "shelf": "100",
+    "callNumber": "NE 100.05",
+    "name": "Nuclear Power: Risk, Waste and Cost",
+    "roleTag": "Explainer \u00b7 Statewide",
+    "summary": "Six questions people ask, answered from records: accident odds, used fuel, uranium mining, taxpayer cost, the Emery County test and public input.",
+    "tags": [
+      "accident risk",
+      "used fuel",
+      "uranium",
+      "Moab",
+      "cost",
+      "polls"
+    ],
+    "dateAdded": "2026-12-24",
+    "dateUpdated": "2026-12-24"
+  },
+  {
     "slug": "federal-permits",
     "shelf": "200",
     "callNumber": "NE 200.01",
@@ -87,7 +105,7 @@ const NE_PAGES = [
     "callNumber": "NE 300.01",
     "name": "The San Rafael Energy Lab",
     "roleTag": "Case file \u00b7 Emery County",
-    "summary": "Valar's test reactor, the lab rents, the county land sale, the Inland Port parcel, and the state permit we could not find.",
+    "summary": "Valar's test reactor, the lab rents, the county land sale, the Inland Port parcel, and what the state says about its license.",
     "tags": [
       "Emery County",
       "Valar",
@@ -96,7 +114,7 @@ const NE_PAGES = [
       "Orangeville"
     ],
     "dateAdded": "2026-10-29",
-    "dateUpdated": "2026-12-22"
+    "dateUpdated": "2026-12-24"
   },
   {
     "slug": "carbon-county-lease",
