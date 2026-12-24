@@ -17,7 +17,7 @@ const NE_PAGES = [
       "Owens"
     ],
     "dateAdded": "2026-10-29",
-    "dateUpdated": "2026-10-29"
+    "dateUpdated": "2026-12-24"
   },
   {
     "slug": "consortium-and-people",
@@ -34,7 +34,7 @@ const NE_PAGES = [
       "Consortium"
     ],
     "dateAdded": "2026-10-29",
-    "dateUpdated": "2026-10-29"
+    "dateUpdated": "2026-12-24"
   },
   {
     "slug": "public-input",
@@ -49,7 +49,7 @@ const NE_PAGES = [
       "consent-based siting"
     ],
     "dateAdded": "2026-10-29",
-    "dateUpdated": "2026-10-29"
+    "dateUpdated": "2026-12-24"
   },
   {
     "slug": "timeline",
@@ -57,12 +57,12 @@ const NE_PAGES = [
     "callNumber": "NE 100.04",
     "name": "The Timeline",
     "roleTag": "Timeline \u00b7 2012\u20132026",
-    "summary": "Every dated step we found, from Green River water rights to the reports due this fall.",
+    "summary": "Every dated step we found, from Green River water rights to the state reports turned in this fall.",
     "tags": [
       "timeline"
     ],
     "dateAdded": "2026-10-29",
-    "dateUpdated": "2026-12-22"
+    "dateUpdated": "2026-12-24"
   },
   {
     "slug": "nuclear-questions",
@@ -97,7 +97,7 @@ const NE_PAGES = [
       "Texas v. NRC"
     ],
     "dateAdded": "2026-10-29",
-    "dateUpdated": "2026-12-22"
+    "dateUpdated": "2026-12-24"
   },
   {
     "slug": "san-rafael-lab",
@@ -122,7 +122,7 @@ const NE_PAGES = [
     "callNumber": "NE 300.02",
     "name": "Carbon County: the Wellington Lease",
     "roleTag": "Case file \u00b7 Carbon County",
-    "summary": "The Trust Lands board's approval of a 640-acre lease agreement with Valar, its terms, and the 9,000-acre federal land request.",
+    "summary": "The Trust Lands board's approval of a 640-acre lease agreement with Valar, its terms, and the 9,000-acre federal land request. Permit approved Nov. 12.",
     "tags": [
       "Carbon County",
       "Wellington",
@@ -131,6 +131,6 @@ const NE_PAGES = [
       "BLM"
     ],
     "dateAdded": "2026-10-29",
-    "dateUpdated": "2026-10-29"
+    "dateUpdated": "2026-12-24"
   }
 ];
