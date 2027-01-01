@@ -80,7 +80,7 @@ const NE_PAGES = [
       "polls"
     ],
     "dateAdded": "2026-12-24",
-    "dateUpdated": "2026-12-24"
+    "dateUpdated": "2027-01-01"
   },
   {
     "slug": "federal-permits",
@@ -131,6 +131,6 @@ const NE_PAGES = [
       "BLM"
     ],
     "dateAdded": "2026-10-29",
-    "dateUpdated": "2026-12-24"
+    "dateUpdated": "2027-01-01"
   }
 ];
